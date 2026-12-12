@@ -24,16 +24,16 @@ TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_ID = 6777943949
 
 MAIN_CHANNEL = "@kinoj90"
-STORAGE_CHANNEL = "@ripm6"
+STORAGE_CHANNEL = "@kusyi8"
 DB_FILE = "movies.json"
 
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN")
-REPOSITORY = os.getenv("GITHUB_REPOSITORY", "khurshed34/kino-bot-new")
+REPOSITORY = os.getenv("GITHUB_REPOSITORY", "khurshed34/kino-bot-new2")
 BRANCH = os.getenv("GITHUB_REF_NAME", "main")
 
 REQUIRED_CHANNELS = [
     {"id": "@merlin267", "url": "https://t.me/merlin267"},
-    {"id": -1004473443170, "url": "https://t.me/+gWWLvmg8BMsyZmUy"},
+    {"id": -1004307552065, "url": "https://t.me/+lb1ZPri4VWs3ZTUy"},
     {"id": "@kinoj90", "url": "https://t.me/kinoj90"}
 ]
 
